@@ -1,0 +1,141 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>A Chololowicz gr.5 Projekt PK konsolowy taskboard: Plik źródłowy NodeZlecenie.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">A Chololowicz gr.5 Projekt PK konsolowy taskboard
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Wygenerowano za pomocą Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Szukaj',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_node_zlecenie_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Wczytywanie...</div>
+<div class="SRStatus" id="Searching">Szukanie...</div>
+<div class="SRStatus" id="NoMatches">Brak dopasowań</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">NodeZlecenie.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_node_zlecenie_8h.html">Idź do dokumentacji tego pliku.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="_zlecenia_8h.html">Zlecenia.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="class_node_zlecenie.html">   17</a></span><span class="keyword">class </span><a class="code hl_function" href="class_node_zlecenie.html#a02387fab65dac5266d8d23299ec9efe3">NodeZlecenie</a> {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <a class="code hl_class" href="class_zlecenie.html">Zlecenie</a>* konkretneZlecenie;  </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <a class="code hl_function" href="class_node_zlecenie.html#a02387fab65dac5266d8d23299ec9efe3">NodeZlecenie</a>* nastepnyNode;   </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <a class="code hl_function" href="class_node_zlecenie.html#a02387fab65dac5266d8d23299ec9efe3">NodeZlecenie</a>(<a class="code hl_class" href="class_zlecenie.html">Zlecenie</a>* konkretneZlecenie);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_function" href="class_node_zlecenie.html#add299f1e20f5794c91b2f3b55ed40ff6">~NodeZlecenie</a>();</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <a class="code hl_class" href="class_zlecenie.html">Zlecenie</a>* <a class="code hl_function" href="class_node_zlecenie.html#a45d5fabcb4e89165a2405972e20668e1">getZlecenie</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <a class="code hl_function" href="class_node_zlecenie.html#a02387fab65dac5266d8d23299ec9efe3">NodeZlecenie</a>* <a class="code hl_function" href="class_node_zlecenie.html#a28afd8c80e475204904d60c78b3c0d56">getNastepny</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_node_zlecenie.html#a4d45a7cdf16d6f06544c8180ddbd2002">setNastepny</a>(<a class="code hl_function" href="class_node_zlecenie.html#a02387fab65dac5266d8d23299ec9efe3">NodeZlecenie</a>* nowyNastepnyNode);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>};</div>
+</div>
+<div class="ttc" id="a_zlecenia_8h_html"><div class="ttname"><a href="_zlecenia_8h.html">Zlecenia.h</a></div></div>
+<div class="ttc" id="aclass_node_zlecenie_html_a02387fab65dac5266d8d23299ec9efe3"><div class="ttname"><a href="class_node_zlecenie.html#a02387fab65dac5266d8d23299ec9efe3">NodeZlecenie::NodeZlecenie</a></div><div class="ttdeci">NodeZlecenie(Zlecenie *konkretneZlecenie)</div><div class="ttdoc">Konstruktor tworzacy nowy Node.</div><div class="ttdef"><b>Definicja</b> NodeZlecenie.cpp:3</div></div>
+<div class="ttc" id="aclass_node_zlecenie_html_a28afd8c80e475204904d60c78b3c0d56"><div class="ttname"><a href="class_node_zlecenie.html#a28afd8c80e475204904d60c78b3c0d56">NodeZlecenie::getNastepny</a></div><div class="ttdeci">NodeZlecenie * getNastepny() const</div><div class="ttdoc">pobiera wskaznik na nastepny Node na liscie</div><div class="ttdef"><b>Definicja</b> NodeZlecenie.cpp:11</div></div>
+<div class="ttc" id="aclass_node_zlecenie_html_a45d5fabcb4e89165a2405972e20668e1"><div class="ttname"><a href="class_node_zlecenie.html#a45d5fabcb4e89165a2405972e20668e1">NodeZlecenie::getZlecenie</a></div><div class="ttdeci">Zlecenie * getZlecenie() const</div><div class="ttdoc">pobiera wskaznik na konkretne zlecenie przechowywane w Nodzie</div><div class="ttdef"><b>Definicja</b> NodeZlecenie.cpp:7</div></div>
+<div class="ttc" id="aclass_node_zlecenie_html_a4d45a7cdf16d6f06544c8180ddbd2002"><div class="ttname"><a href="class_node_zlecenie.html#a4d45a7cdf16d6f06544c8180ddbd2002">NodeZlecenie::setNastepny</a></div><div class="ttdeci">void setNastepny(NodeZlecenie *nowyNastepnyNode)</div><div class="ttdoc">ustawia wskaznik na nasetpny node na liscie</div><div class="ttdef"><b>Definicja</b> NodeZlecenie.cpp:15</div></div>
+<div class="ttc" id="aclass_node_zlecenie_html_add299f1e20f5794c91b2f3b55ed40ff6"><div class="ttname"><a href="class_node_zlecenie.html#add299f1e20f5794c91b2f3b55ed40ff6">NodeZlecenie::~NodeZlecenie</a></div><div class="ttdeci">~NodeZlecenie()</div><div class="ttdoc">destruktor Node&#39;a</div><div class="ttdef"><b>Definicja</b> NodeZlecenie.cpp:20</div></div>
+<div class="ttc" id="aclass_zlecenie_html"><div class="ttname"><a href="class_zlecenie.html">Zlecenie</a></div><div class="ttdoc">Abstrakcyjna klasa bazowa reprezentujaca pojedyncze zlecenie Skupia bazowo wspolne cechy formatow wid...</div><div class="ttdef"><b>Definicja</b> Zlecenia.h:14</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="_node_zlecenie_8h.html">NodeZlecenie.h</a></li>
+    <li class="footer">Wygenerowano za pomocą <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

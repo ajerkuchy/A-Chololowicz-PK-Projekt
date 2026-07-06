@@ -1,0 +1,32 @@
+<map id="main.cpp" name="main.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="120,5,194,32"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="107,453,178,480"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="126,35,91,55,51,84,34,102,20,122,11,143,8,167,8,319,11,339,17,358,42,393,73,422,107,445,102,446,70,426,38,397,13,361,5,340,3,319,3,166,6,142,16,119,30,99,48,80,88,51,129,30"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="413,453,467,480"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="194,22,302,38,434,67,495,86,546,109,581,135,591,150,595,166,595,319,592,342,583,363,555,400,519,429,482,450,480,445,516,424,551,396,579,360,586,340,589,318,589,167,586,153,577,139,544,113,493,91,433,72,301,43,196,27"/>
+<area shape="rect" id="Node000004" href="$_tablica_glowna_8h.html" title="Deklaracja glownej klasy zarzadzajacej calym systemem." alt="" coords="243,80,360,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="182,30,265,71,260,74,183,35"/>
+<area shape="rect" id="Node000007" href="$_zlecenia_8h.html" title=" " alt="" coords="234,304,315,331"/>
+<area shape="poly" id="edge20_Node000001_Node000007" title=" " alt="" coords="160,30,187,126,209,191,236,255,258,292,253,291,231,257,204,193,182,128,159,35"/>
+<area shape="rect" id="Node000008" href="$_klient_8h.html" title="Deklaracja klasy Klient reprezentujaca zleceniodawce dla agencji." alt="" coords="145,379,210,405"/>
+<area shape="poly" id="edge21_Node000001_Node000008" title=" " alt="" coords="149,35,125,90,114,128,109,167,109,244,114,278,127,311,160,366,155,367,122,314,109,280,104,244,104,167,109,127,120,88,151,30"/>
+<area shape="poly" id="edge19_Node000004_Node000003" title=" " alt="" coords="360,102,420,118,479,145,505,163,525,185,539,211,544,241,544,319,537,357,518,392,494,422,469,446,467,441,490,418,514,389,532,355,539,318,539,242,534,213,521,188,501,167,476,149,418,123,361,107"/>
+<area shape="rect" id="Node000005" href="$_status_kolumna_8h.html" title="Deklaracja klasy StatusKolumna zarzadzajacej kolumnami statusu na tablicy zadan (pod postacia dynamic..." alt="" coords="241,155,362,181"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="302,105,304,140,299,138,300,110"/>
+<area shape="poly" id="edge17_Node000005_Node000002" title=" " alt="" coords="281,184,246,214,198,258,154,314,137,346,125,379,125,410,133,440,127,438,119,410,120,378,132,344,150,311,194,254,242,210,285,180"/>
+<area shape="poly" id="edge18_Node000005_Node000003" title=" " alt="" coords="320,179,347,200,372,228,401,282,421,341,433,395,439,440,435,437,428,396,415,342,396,285,367,231,343,204,320,184"/>
+<area shape="rect" id="Node000006" href="$_node_zlecenie_8h.html" title="Deklaracja wezla listy przechowujacego poszczegolne zlecenia." alt="" coords="245,229,358,256"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="302,179,304,215,299,213,300,184"/>
+<area shape="poly" id="edge15_Node000006_Node000002" title=" " alt="" coords="271,258,240,278,200,304,164,338,136,380,131,409,135,439,130,438,125,409,131,378,159,335,197,300,237,273,275,255"/>
+<area shape="poly" id="edge16_Node000006_Node000003" title=" " alt="" coords="312,254,352,307,398,377,430,440,425,438,394,380,348,310,310,259"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="298,254,287,291,282,288,295,259"/>
+<area shape="poly" id="edge13_Node000007_Node000002" title=" " alt="" coords="271,329,253,367,225,407,202,429,178,447,175,442,199,424,221,404,248,365,267,333"/>
+<area shape="poly" id="edge14_Node000007_Node000003" title=" " alt="" coords="297,329,331,350,366,377,398,409,424,442,419,441,394,412,362,381,328,354,296,334"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="260,330,208,372,205,367,255,333"/>
+<area shape="rect" id="Node000009" href="$_notka_8h.html" title="Deklaracja klasy Notka do obslugi uwag klientow." alt="" coords="285,379,352,405"/>
+<area shape="poly" id="edge10_Node000007_Node000009" title=" " alt="" coords="283,329,306,366,301,365,281,334"/>
+<area shape="poly" id="edge8_Node000008_Node000002" title=" " alt="" coords="174,404,157,441,153,437,169,407"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="211,400,401,452,396,455,210,405"/>
+<area shape="poly" id="edge11_Node000009_Node000002" title=" " alt="" coords="291,405,189,449,187,444,285,406"/>
+<area shape="poly" id="edge12_Node000009_Node000003" title=" " alt="" coords="341,403,408,445,403,445,339,408"/>
+</map>

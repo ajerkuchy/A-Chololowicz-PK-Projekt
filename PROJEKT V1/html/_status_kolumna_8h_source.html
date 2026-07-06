@@ -1,0 +1,150 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>A Chololowicz gr.5 Projekt PK konsolowy taskboard: Plik źródłowy StatusKolumna.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">A Chololowicz gr.5 Projekt PK konsolowy taskboard
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Wygenerowano za pomocą Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Szukaj',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_status_kolumna_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Wczytywanie...</div>
+<div class="SRStatus" id="Searching">Szukanie...</div>
+<div class="SRStatus" id="NoMatches">Brak dopasowań</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">StatusKolumna.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_status_kolumna_8h.html">Idź do dokumentacji tego pliku.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="_node_zlecenie_8h.html">NodeZlecenie.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="foldopen" id="foldopen00016" data-start="{" data-end="};">
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="class_status_kolumna.html">   16</a></span><span class="keyword">class </span><a class="code hl_function" href="class_status_kolumna.html#a391c8e6a4bc5612bb14aac4304d81b93">StatusKolumna</a> {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    std::string nazwaKolumny;   </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <a class="code hl_class" href="class_node_zlecenie.html">NodeZlecenie</a>* pierwszyNodeListy; </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_function" href="class_status_kolumna.html#a391c8e6a4bc5612bb14aac4304d81b93">StatusKolumna</a>(std::string nazwaKolumny);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <a class="code hl_function" href="class_status_kolumna.html#a86d0544d96e0c3ca4efcffde7a849a40">~StatusKolumna</a>();</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_status_kolumna.html#afd9cdcaa2fb119a969f5a99a379b5a3b">dodajZlecenie</a>(<a class="code hl_class" href="class_zlecenie.html">Zlecenie</a>* noweZlecenie);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_status_kolumna.html#a399295c9343c40585dcfeb78ef4ceb83">wyswietlKolumne</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    std::string <a class="code hl_function" href="class_status_kolumna.html#af83394728a6e4a1907bdf8a812de429c">getNazwa</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>};</div>
+</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="ttc" id="a_node_zlecenie_8h_html"><div class="ttname"><a href="_node_zlecenie_8h.html">NodeZlecenie.h</a></div><div class="ttdoc">Deklaracja wezla listy przechowujacego poszczegolne zlecenia.</div></div>
+<div class="ttc" id="aclass_node_zlecenie_html"><div class="ttname"><a href="class_node_zlecenie.html">NodeZlecenie</a></div><div class="ttdoc">Klasa reprezentujaca pojedynczy node (wezel) w dynamicznej liscie Przechowuje wskaznik na 1) Zlecenie...</div><div class="ttdef"><b>Definicja</b> NodeZlecenie.h:17</div></div>
+<div class="ttc" id="aclass_status_kolumna_html_a391c8e6a4bc5612bb14aac4304d81b93"><div class="ttname"><a href="class_status_kolumna.html#a391c8e6a4bc5612bb14aac4304d81b93">StatusKolumna::StatusKolumna</a></div><div class="ttdeci">StatusKolumna(std::string nazwaKolumny)</div><div class="ttdoc">Konstruktor pustej kolumny statusu.</div><div class="ttdef"><b>Definicja</b> StatusKolumna.cpp:5</div></div>
+<div class="ttc" id="aclass_status_kolumna_html_a399295c9343c40585dcfeb78ef4ceb83"><div class="ttname"><a href="class_status_kolumna.html#a399295c9343c40585dcfeb78ef4ceb83">StatusKolumna::wyswietlKolumne</a></div><div class="ttdeci">void wyswietlKolumne() const</div><div class="ttdoc">Wyswietla szczegoly kazdego zlecenia z calej listy.</div><div class="ttdef"><b>Definicja</b> StatusKolumna.cpp:39</div></div>
+<div class="ttc" id="aclass_status_kolumna_html_a86d0544d96e0c3ca4efcffde7a849a40"><div class="ttname"><a href="class_status_kolumna.html#a86d0544d96e0c3ca4efcffde7a849a40">StatusKolumna::~StatusKolumna</a></div><div class="ttdeci">~StatusKolumna()</div><div class="ttdoc">Destruktor wszystkich Node&#39;ow (wszystkich elementow listy).</div><div class="ttdef"><b>Definicja</b> StatusKolumna.cpp:9</div></div>
+<div class="ttc" id="aclass_status_kolumna_html_af83394728a6e4a1907bdf8a812de429c"><div class="ttname"><a href="class_status_kolumna.html#af83394728a6e4a1907bdf8a812de429c">StatusKolumna::getNazwa</a></div><div class="ttdeci">std::string getNazwa() const</div><div class="ttdoc">Pobiera nazwe kolumny statusu.</div><div class="ttdef"><b>Definicja</b> StatusKolumna.cpp:58</div></div>
+<div class="ttc" id="aclass_status_kolumna_html_afd9cdcaa2fb119a969f5a99a379b5a3b"><div class="ttname"><a href="class_status_kolumna.html#afd9cdcaa2fb119a969f5a99a379b5a3b">StatusKolumna::dodajZlecenie</a></div><div class="ttdeci">void dodajZlecenie(Zlecenie *noweZlecenie)</div><div class="ttdoc">tworzy nowy Node i dodaje go na koniec &#39;kolumny&#39;</div><div class="ttdef"><b>Definicja</b> StatusKolumna.cpp:20</div></div>
+<div class="ttc" id="aclass_zlecenie_html"><div class="ttname"><a href="class_zlecenie.html">Zlecenie</a></div><div class="ttdoc">Abstrakcyjna klasa bazowa reprezentujaca pojedyncze zlecenie Skupia bazowo wspolne cechy formatow wid...</div><div class="ttdef"><b>Definicja</b> Zlecenia.h:14</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="_status_kolumna_8h.html">StatusKolumna.h</a></li>
+    <li class="footer">Wygenerowano za pomocą <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

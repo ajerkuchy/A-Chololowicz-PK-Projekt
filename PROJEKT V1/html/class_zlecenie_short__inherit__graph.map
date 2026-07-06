@@ -1,0 +1,5 @@
+<map id="ZlecenieShort" name="ZlecenieShort">
+<area shape="rect" id="Node000001" title="Klasa potomna reprezentujaca krotkie formaty pionowe." alt="" coords="5,80,107,107"/>
+<area shape="rect" id="Node000002" href="$class_zlecenie.html" title="Abstrakcyjna klasa bazowa reprezentujaca pojedyncze zlecenie Skupia bazowo wspolne cechy formatow wid..." alt="" coords="21,5,91,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="58,46,59,80,53,79,54,50"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="Zlecenie" name="Zlecenie">
+<area shape="rect" id="Node000001" title="Abstrakcyjna klasa bazowa reprezentujaca pojedyncze zlecenie Skupia bazowo wspolne cechy formatow wid..." alt="" coords="151,5,222,32"/>
+<area shape="rect" id="Node000002" href="$class_zlecenie_long.html" title="Klasa potomna reprezentujaca dlugie (poziome) formaty." alt="" coords="5,80,104,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,41,79,82,76,77,148,38"/>
+<area shape="rect" id="Node000003" href="$class_zlecenie_podcast.html" title="Klasa potomna reprezentujaca formaty typu podcast." alt="" coords="127,80,246,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="188,46,189,81,184,78,185,50"/>
+<area shape="rect" id="Node000004" href="$class_zlecenie_short.html" title="Klasa potomna reprezentujaca krotkie formaty pionowe." alt="" coords="269,80,370,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="223,37,299,79,294,80,222,42"/>
+</map>

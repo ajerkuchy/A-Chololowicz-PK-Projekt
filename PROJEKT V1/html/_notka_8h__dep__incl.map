@@ -1,0 +1,24 @@
+<map id="Notka.h" name="Notka.h">
+<area shape="rect" id="Node000001" title="Deklaracja klasy Notka do obslugi uwag klientow." alt="" coords="234,5,301,32"/>
+<area shape="rect" id="Node000002" href="$_notka_8cpp.html" title=" " alt="" coords="175,80,256,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="248,47,227,81,222,78,251,43"/>
+<area shape="rect" id="Node000003" href="$_zlecenia_8h.html" title=" " alt="" coords="280,80,362,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="286,42,314,80,309,80,286,47"/>
+<area shape="rect" id="Node000004" href="$_node_zlecenie_8h.html" title="Deklaracja wezla listy przechowujacego poszczegolne zlecenia." alt="" coords="166,155,278,181"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="290,118,241,156,238,152,294,114"/>
+<area shape="rect" id="Node000010" href="$main_8cpp.html" title=" " alt="" coords="284,379,358,405"/>
+<area shape="poly" id="edge11_Node000003_Node000010" title=" " alt="" coords="323,121,324,379,318,378,319,123"/>
+<area shape="rect" id="Node000011" href="$_zlecenia_8cpp.html" title=" " alt="" coords="359,155,454,181"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="348,114,394,154,389,154,347,119"/>
+<area shape="rect" id="Node000005" href="$_node_zlecenie_8cpp.html" title=" " alt="" coords="11,229,138,256"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="181,191,102,231,99,227,184,186"/>
+<area shape="rect" id="Node000006" href="$_status_kolumna_8h.html" title="Deklaracja klasy StatusKolumna zarzadzajacej kolumnami statusu na tablicy zadan (pod postacia dynamic..." alt="" coords="162,229,283,256"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="224,195,225,230,220,228,221,200"/>
+<area shape="rect" id="Node000007" href="$_status_kolumna_8cpp.html" title=" " alt="" coords="5,304,141,331"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="181,265,101,306,98,301,184,261"/>
+<area shape="rect" id="Node000008" href="$_tablica_glowna_8h.html" title="Deklaracja glownej klasy zarzadzajacej calym systemem." alt="" coords="165,304,282,331"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="224,270,226,305,221,302,221,274"/>
+<area shape="rect" id="Node000009" href="$_tablica_glowna_8cpp.html" title=" " alt="" coords="129,379,260,405"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="215,344,201,380,197,376,211,347"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="253,338,307,378,302,378,252,343"/>
+</map>

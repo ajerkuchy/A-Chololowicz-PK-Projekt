@@ -1,0 +1,78 @@
+\doxysection{Zlecenia.\+h}
+\hypertarget{_zlecenia_8h_source}{}\label{_zlecenia_8h_source}\doxymbox{\hyperlink{_zlecenia_8h}{Idź do dokumentacji tego pliku.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_klient_8h}{Klient.h}}"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{_notka_8h}{Notka.h}}"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_zlecenie_a327c26b461dcb552ce391591a1621e04}{Zlecenie}}\ \{}
+\DoxyCodeLine{00015\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00016\ \ \ \ \ std::string\ \doxymbox{\hyperlink{class_zlecenie_abf226931cf6fcb8b18225d50126d9369}{tytul}};}
+\DoxyCodeLine{00017\ \ \ \ \ std::string\ \doxymbox{\hyperlink{class_zlecenie_a4dbec3e01acab0401a30a5598b48aac4}{opis}};}
+\DoxyCodeLine{00018\ \ \ \ \ std::string\ \doxymbox{\hyperlink{class_zlecenie_a4e819b44c43a27a60e93ece5e0911462}{deadline}};\ }
+\DoxyCodeLine{00019\ \ \ \ \ std::string\ \doxymbox{\hyperlink{class_zlecenie_a3279e41753cbbc153891af2b69aaf263}{kategoria}};}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{class_zlecenie_a729d39608c240ea23a29304da13c0d93}{stawka}};}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_zlecenie_aae02ec6271ac015aded5b78ee01a7682}{priorytet}};}
+\DoxyCodeLine{00022\ \ \ \ \ \doxymbox{\hyperlink{class_klient}{Klient}}*\ \doxymbox{\hyperlink{class_zlecenie_a0a656c6212c80176c2f17fc666a7615b}{zleceniodawca}};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \ \ \doxymbox{\hyperlink{class_notka}{Notka}}**\ \doxymbox{\hyperlink{class_zlecenie_acfe8ecb6b18644193148bcef3439f5c1}{tablicaNotek}};\ }
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_zlecenie_a1206f9368b40fede6b47b6e5cc104074}{liczbaNotek}};}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_zlecenie_a4fad404cc3f6180ce0bc9ac2457b7b75}{maxNotek}};}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00032\ \ \ \ \ \doxymbox{\hyperlink{class_zlecenie_a327c26b461dcb552ce391591a1621e04}{Zlecenie}}(std::string\ \doxymbox{\hyperlink{class_zlecenie_abf226931cf6fcb8b18225d50126d9369}{tytul}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a4dbec3e01acab0401a30a5598b48aac4}{opis}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a4e819b44c43a27a60e93ece5e0911462}{deadline}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a3279e41753cbbc153891af2b69aaf263}{kategoria}},\ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{class_zlecenie_a729d39608c240ea23a29304da13c0d93}{stawka}},\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_zlecenie_aae02ec6271ac015aded5b78ee01a7682}{priorytet}},\ \doxymbox{\hyperlink{class_klient}{Klient}}*\ klient);}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keyword}{virtual}\ \doxymbox{\hyperlink{class_zlecenie_adb7b1b778d5a1e7db85c74ce97cedc46}{\string~Zlecenie}}()\ \{\}}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_zlecenie_a1c72603196da5061fc229b7884f5748e}{wyswietlSzczegoly}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{comment}{//\ NOTKI\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ }}
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_zlecenie_aa81d9dbd2f8c46fe7d096a18a82788fa}{dodajNotke}}(\doxymbox{\hyperlink{class_notka}{Notka}}*\ nowaNotka);}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_zlecenie_a1f67e4eef428766e58525e3cd616ddf3}{wyswietlNotki}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00060\ \ \ \ \ \doxymbox{\hyperlink{class_notka}{Notka}}*\ \doxymbox{\hyperlink{class_zlecenie_aeff265a04fded6db92e2f4a1033aa75c}{getNotka}}(\textcolor{keywordtype}{int}\ indeks)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_zlecenie_a1498f1dabd6f785fe500845a135373f0}{getLiczbaNotek}}()\ \textcolor{keyword}{const};\ }
+\DoxyCodeLine{00067\ \};}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00076\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_zlecenie_short_a7fd27c38579cc3ffad64c710b66e4824}{ZlecenieShort}}\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_zlecenie_a327c26b461dcb552ce391591a1621e04}{Zlecenie}}\ \{}
+\DoxyCodeLine{00077\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keywordtype}{bool}\ napisy;\ }
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00083\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00084\ \ \ \ \ \doxymbox{\hyperlink{class_zlecenie_short_a7fd27c38579cc3ffad64c710b66e4824}{ZlecenieShort}}(std::string\ \doxymbox{\hyperlink{class_zlecenie_abf226931cf6fcb8b18225d50126d9369}{tytul}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a4dbec3e01acab0401a30a5598b48aac4}{opis}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a4e819b44c43a27a60e93ece5e0911462}{deadline}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a3279e41753cbbc153891af2b69aaf263}{kategoria}},\ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{class_zlecenie_a729d39608c240ea23a29304da13c0d93}{stawka}},\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_zlecenie_aae02ec6271ac015aded5b78ee01a7682}{priorytet}},\ \doxymbox{\hyperlink{class_klient}{Klient}}*\ klient,\ \textcolor{keywordtype}{bool}\ czyNapisy);}
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00089\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_zlecenie_short_a4c5904e143a4d66cbaca22d1607b28dc}{wyswietlSzczegoly}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00090\ \};}
+\DoxyCodeLine{00091\ }
+\DoxyCodeLine{00096\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_zlecenie_long_ac2cace7e8750ba968bdb3d5606195c2a}{ZlecenieLong}}\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_zlecenie_a327c26b461dcb552ce391591a1621e04}{Zlecenie}}\ \{}
+\DoxyCodeLine{00097\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00098\ \ \ \ \ \textcolor{keywordtype}{bool}\ animacje;\ }
+\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00100\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00104\ \ \ \ \ \doxymbox{\hyperlink{class_zlecenie_long_ac2cace7e8750ba968bdb3d5606195c2a}{ZlecenieLong}}(std::string\ \doxymbox{\hyperlink{class_zlecenie_abf226931cf6fcb8b18225d50126d9369}{tytul}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a4dbec3e01acab0401a30a5598b48aac4}{opis}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a4e819b44c43a27a60e93ece5e0911462}{deadline}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a3279e41753cbbc153891af2b69aaf263}{kategoria}},\ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{class_zlecenie_a729d39608c240ea23a29304da13c0d93}{stawka}},\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_zlecenie_aae02ec6271ac015aded5b78ee01a7682}{priorytet}},\ \doxymbox{\hyperlink{class_klient}{Klient}}*\ klient,\ \textcolor{keywordtype}{bool}\ czyAnimacje);}
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00109\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_zlecenie_long_ad603842fa3bff61d3034caaa31d0df6e}{wyswietlSzczegoly}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00110\ \};}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00112\ }
+\DoxyCodeLine{00117\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_zlecenie_podcast_a3f83affba9604f588be4e420e3502b71}{ZleceniePodcast}}\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{class_zlecenie_a327c26b461dcb552ce391591a1621e04}{Zlecenie}}\ \{}
+\DoxyCodeLine{00118\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00119\ \ \ \ \ \textcolor{keywordtype}{bool}\ mastering;\ }
+\DoxyCodeLine{00120\ }
+\DoxyCodeLine{00121\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00125\ \ \ \ \ \doxymbox{\hyperlink{class_zlecenie_podcast_a3f83affba9604f588be4e420e3502b71}{ZleceniePodcast}}(std::string\ \doxymbox{\hyperlink{class_zlecenie_abf226931cf6fcb8b18225d50126d9369}{tytul}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a4dbec3e01acab0401a30a5598b48aac4}{opis}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a4e819b44c43a27a60e93ece5e0911462}{deadline}},\ std::string\ \doxymbox{\hyperlink{class_zlecenie_a3279e41753cbbc153891af2b69aaf263}{kategoria}},\ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{class_zlecenie_a729d39608c240ea23a29304da13c0d93}{stawka}},\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{class_zlecenie_aae02ec6271ac015aded5b78ee01a7682}{priorytet}},\ \doxymbox{\hyperlink{class_klient}{Klient}}*\ klient,\ \textcolor{keywordtype}{bool}\ czyMastering);}
+\DoxyCodeLine{00126\ }
+\DoxyCodeLine{00130\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_zlecenie_podcast_abe6891dd9e00916937f825bd52c163bf}{wyswietlSzczegoly}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00131\ \};}
+
+\end{DoxyCode}

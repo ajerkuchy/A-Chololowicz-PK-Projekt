@@ -1,0 +1,109 @@
+\doxysection{Dokumentacja klasy Node\+Zlecenie}
+\hypertarget{class_node_zlecenie}{}\label{class_node_zlecenie}\index{NodeZlecenie@{NodeZlecenie}}
+
+
+Klasa reprezentujaca pojedynczy node (wezel) w dynamicznej liscie Przechowuje wskaznik na 1) \doxylink{class_zlecenie}{Zlecenie} 2) kolejny node w liscie.  
+
+
+
+
+{\ttfamily \+\#include $<$Node\+Zlecenie.\+h$>$}
+
+\doxysubsubsection*{Metody publiczne}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_node_zlecenie_a02387fab65dac5266d8d23299ec9efe3}{Node\+Zlecenie}} (\doxymbox{\hyperlink{class_zlecenie}{Zlecenie}} \texorpdfstring{$\ast$}{*}konkretne\+Zlecenie)
+\begin{DoxyCompactList}\small\item\em Konstruktor tworzacy nowy Node. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_node_zlecenie_add299f1e20f5794c91b2f3b55ed40ff6}{\texorpdfstring{$\sim$}{\string~}\+Node\+Zlecenie}} ()
+\begin{DoxyCompactList}\small\item\em destruktor Node\textquotesingle{}a \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_zlecenie}{Zlecenie}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_node_zlecenie_a45d5fabcb4e89165a2405972e20668e1}{get\+Zlecenie}} () const
+\begin{DoxyCompactList}\small\item\em pobiera wskaznik na konkretne zlecenie przechowywane w Nodzie \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_node_zlecenie}{Node\+Zlecenie}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_node_zlecenie_a28afd8c80e475204904d60c78b3c0d56}{get\+Nastepny}} () const
+\begin{DoxyCompactList}\small\item\em pobiera wskaznik na nastepny Node na liscie \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_node_zlecenie_a4d45a7cdf16d6f06544c8180ddbd2002}{set\+Nastepny}} (\doxymbox{\hyperlink{class_node_zlecenie}{Node\+Zlecenie}} \texorpdfstring{$\ast$}{*}nowy\+Nastepny\+Node)
+\begin{DoxyCompactList}\small\item\em ustawia wskaznik na nasetpny node na liscie \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Opis szczegółowy}
+Klasa reprezentujaca pojedynczy node (wezel) w dynamicznej liscie Przechowuje wskaznik na 1) \doxylink{class_zlecenie}{Zlecenie} 2) kolejny node w liscie. 
+
+\label{doc-constructors}
+\Hypertarget{class_node_zlecenie_doc-constructors}
+\doxysubsection{Dokumentacja konstruktora i destruktora}
+\Hypertarget{class_node_zlecenie_a02387fab65dac5266d8d23299ec9efe3}\index{NodeZlecenie@{NodeZlecenie}!NodeZlecenie@{NodeZlecenie}}
+\index{NodeZlecenie@{NodeZlecenie}!NodeZlecenie@{NodeZlecenie}}
+\doxysubsubsection{\texorpdfstring{NodeZlecenie()}{NodeZlecenie()}}
+{\footnotesize\ttfamily \label{class_node_zlecenie_a02387fab65dac5266d8d23299ec9efe3} 
+Node\+Zlecenie::\+\+Node\+Zlecenie (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_zlecenie}{Zlecenie}} \texorpdfstring{$\ast$}{*}}]{konkretne\+Zlecenie}{}\end{DoxyParamCaption})}
+
+
+
+Konstruktor tworzacy nowy Node. 
+
+
+\begin{DoxyParams}{Parametry}
+{\em konkretne\+Zlecenie} & Wskaznik na \doxylink{class_zlecenie}{Zlecenie} \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_node_zlecenie_add299f1e20f5794c91b2f3b55ed40ff6}\index{NodeZlecenie@{NodeZlecenie}!````~NodeZlecenie@{\texorpdfstring{$\sim$}{\string~}NodeZlecenie}}
+\index{````~NodeZlecenie@{\texorpdfstring{$\sim$}{\string~}NodeZlecenie}!NodeZlecenie@{NodeZlecenie}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}NodeZlecenie()}{\string~NodeZlecenie()}}
+{\footnotesize\ttfamily \label{class_node_zlecenie_add299f1e20f5794c91b2f3b55ed40ff6} 
+Node\+Zlecenie::\+\texorpdfstring{$\sim$}{\string~}\+Node\+Zlecenie (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+destruktor Node\textquotesingle{}a 
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_node_zlecenie_doc-func-members}
+\doxysubsection{Dokumentacja funkcji składowych}
+\Hypertarget{class_node_zlecenie_a28afd8c80e475204904d60c78b3c0d56}\index{NodeZlecenie@{NodeZlecenie}!getNastepny@{getNastepny}}
+\index{getNastepny@{getNastepny}!NodeZlecenie@{NodeZlecenie}}
+\doxysubsubsection{\texorpdfstring{getNastepny()}{getNastepny()}}
+{\footnotesize\ttfamily \label{class_node_zlecenie_a28afd8c80e475204904d60c78b3c0d56} 
+\doxymbox{\hyperlink{class_node_zlecenie}{Node\+Zlecenie}} \texorpdfstring{$\ast$}{*} Node\+Zlecenie::\+get\+Nastepny (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+pobiera wskaznik na nastepny Node na liscie 
+
+\begin{DoxyReturn}{Zwraca}
+Node\+Zlecenie\texorpdfstring{$\ast$}{*} (wskaznik na nastepny element) 
+\end{DoxyReturn}
+\Hypertarget{class_node_zlecenie_a45d5fabcb4e89165a2405972e20668e1}\index{NodeZlecenie@{NodeZlecenie}!getZlecenie@{getZlecenie}}
+\index{getZlecenie@{getZlecenie}!NodeZlecenie@{NodeZlecenie}}
+\doxysubsubsection{\texorpdfstring{getZlecenie()}{getZlecenie()}}
+{\footnotesize\ttfamily \label{class_node_zlecenie_a45d5fabcb4e89165a2405972e20668e1} 
+\doxymbox{\hyperlink{class_zlecenie}{Zlecenie}} \texorpdfstring{$\ast$}{*} Node\+Zlecenie::\+get\+Zlecenie (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+pobiera wskaznik na konkretne zlecenie przechowywane w Nodzie 
+
+\begin{DoxyReturn}{Zwraca}
+Zlecenie\texorpdfstring{$\ast$}{*} (wskaznik na obiekt konkretnego zlecenia) 
+\end{DoxyReturn}
+\Hypertarget{class_node_zlecenie_a4d45a7cdf16d6f06544c8180ddbd2002}\index{NodeZlecenie@{NodeZlecenie}!setNastepny@{setNastepny}}
+\index{setNastepny@{setNastepny}!NodeZlecenie@{NodeZlecenie}}
+\doxysubsubsection{\texorpdfstring{setNastepny()}{setNastepny()}}
+{\footnotesize\ttfamily \label{class_node_zlecenie_a4d45a7cdf16d6f06544c8180ddbd2002} 
+void Node\+Zlecenie::\+set\+Nastepny (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_node_zlecenie}{Node\+Zlecenie}} \texorpdfstring{$\ast$}{*}}]{nowy\+Nastepny\+Node}{}\end{DoxyParamCaption})}
+
+
+
+ustawia wskaznik na nasetpny node na liscie 
+
+
+\begin{DoxyParams}{Parametry}
+{\em nowy\+Nastepny\+Node} & -\/ Wskaznik na nowy nastepny element w liscie \\
+\hline
+\end{DoxyParams}
+
+
+Dokumentacja dla tej klasy została wygenerowana z plików:\+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_node_zlecenie_8h}{Node\+Zlecenie.\+h}}\item 
+\doxymbox{\hyperlink{_node_zlecenie_8cpp}{Node\+Zlecenie.\+cpp}}\end{DoxyCompactItemize}

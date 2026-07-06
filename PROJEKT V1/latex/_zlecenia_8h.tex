@@ -1,0 +1,33 @@
+\doxysection{Dokumentacja pliku Zlecenia.\+h}
+\hypertarget{_zlecenia_8h}{}\label{_zlecenia_8h}\index{Zlecenia.h@{Zlecenia.h}}
+{\ttfamily \+\#include "{}Klient.\+h"{}}\newline
+{\ttfamily \+\#include "{}Notka.\+h"{}}\newline
+{\ttfamily \+\#include $<$iostream$>$}\newline
+{\ttfamily \+\#include $<$string$>$}\newline
+Wykres zależności załączania dla Zlecenia.\+h:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=222pt]{_zlecenia_8h__incl}
+\end{center}
+\end{figure}
+Ten wykres pokazuje, które pliki bezpośrednio lub pośrednio załączają ten plik:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{_zlecenia_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Komponenty}
+\begin{DoxyCompactItemize}
+\item 
+class \doxymbox{\hyperlink{class_zlecenie}{Zlecenie}}
+\begin{DoxyCompactList}\small\item\em Abstrakcyjna klasa bazowa reprezentujaca pojedyncze zlecenie Skupia bazowo wspolne cechy formatow wideo, a dla szczegolow zadania wymaga wykorzystania metody polimorficznej. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_zlecenie_short}{Zlecenie\+Short}}
+\begin{DoxyCompactList}\small\item\em Klasa potomna reprezentujaca krotkie formaty pionowe. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_zlecenie_long}{Zlecenie\+Long}}
+\begin{DoxyCompactList}\small\item\em Klasa potomna reprezentujaca dlugie (poziome) formaty. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_zlecenie_podcast}{Zlecenie\+Podcast}}
+\begin{DoxyCompactList}\small\item\em Klasa potomna reprezentujaca formaty typu podcast. \end{DoxyCompactList}\end{DoxyCompactItemize}

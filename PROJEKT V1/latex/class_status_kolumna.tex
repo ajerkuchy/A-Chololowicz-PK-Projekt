@@ -1,0 +1,101 @@
+\doxysection{Dokumentacja klasy Status\+Kolumna}
+\hypertarget{class_status_kolumna}{}\label{class_status_kolumna}\index{StatusKolumna@{StatusKolumna}}
+
+
+Klasa reprezentujaca pojedyncza kolumne na tablicy zadan w postaci dynamicznej listy jednokierunkowej Pozwala dodawac i przegladac zlecenia oraz automatycznie zarzadza pamiecia podpietych Node\textquotesingle{}ow.  
+
+
+
+
+{\ttfamily \+\#include $<$Status\+Kolumna.\+h$>$}
+
+\doxysubsubsection*{Metody publiczne}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_status_kolumna_a391c8e6a4bc5612bb14aac4304d81b93}{Status\+Kolumna}} (std::\+string nazwa\+Kolumny)
+\begin{DoxyCompactList}\small\item\em Konstruktor pustej kolumny statusu. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_status_kolumna_a86d0544d96e0c3ca4efcffde7a849a40}{\texorpdfstring{$\sim$}{\string~}\+Status\+Kolumna}} ()
+\begin{DoxyCompactList}\small\item\em Destruktor wszystkich Node\textquotesingle{}ow (wszystkich elementow listy). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_status_kolumna_afd9cdcaa2fb119a969f5a99a379b5a3b}{dodaj\+Zlecenie}} (\doxymbox{\hyperlink{class_zlecenie}{Zlecenie}} \texorpdfstring{$\ast$}{*}nowe\+Zlecenie)
+\begin{DoxyCompactList}\small\item\em tworzy nowy Node i dodaje go na koniec \textquotesingle{}kolumny\textquotesingle{} \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_status_kolumna_a399295c9343c40585dcfeb78ef4ceb83}{wyswietl\+Kolumne}} () const
+\begin{DoxyCompactList}\small\item\em Wyswietla szczegoly kazdego zlecenia z calej listy. \end{DoxyCompactList}\item 
+std::\+string \doxymbox{\hyperlink{class_status_kolumna_af83394728a6e4a1907bdf8a812de429c}{get\+Nazwa}} () const
+\begin{DoxyCompactList}\small\item\em Pobiera nazwe kolumny statusu. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Opis szczegółowy}
+Klasa reprezentujaca pojedyncza kolumne na tablicy zadan w postaci dynamicznej listy jednokierunkowej Pozwala dodawac i przegladac zlecenia oraz automatycznie zarzadza pamiecia podpietych Node\textquotesingle{}ow. 
+
+\label{doc-constructors}
+\Hypertarget{class_status_kolumna_doc-constructors}
+\doxysubsection{Dokumentacja konstruktora i destruktora}
+\Hypertarget{class_status_kolumna_a391c8e6a4bc5612bb14aac4304d81b93}\index{StatusKolumna@{StatusKolumna}!StatusKolumna@{StatusKolumna}}
+\index{StatusKolumna@{StatusKolumna}!StatusKolumna@{StatusKolumna}}
+\doxysubsubsection{\texorpdfstring{StatusKolumna()}{StatusKolumna()}}
+{\footnotesize\ttfamily \label{class_status_kolumna_a391c8e6a4bc5612bb14aac4304d81b93} 
+Status\+Kolumna::\+\+Status\+Kolumna (\begin{DoxyParamCaption}\item[{std::\+string}]{nazwa\+Kolumny}{}\end{DoxyParamCaption})}
+
+
+
+Konstruktor pustej kolumny statusu. 
+
+\Hypertarget{class_status_kolumna_a86d0544d96e0c3ca4efcffde7a849a40}\index{StatusKolumna@{StatusKolumna}!````~StatusKolumna@{\texorpdfstring{$\sim$}{\string~}StatusKolumna}}
+\index{````~StatusKolumna@{\texorpdfstring{$\sim$}{\string~}StatusKolumna}!StatusKolumna@{StatusKolumna}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}StatusKolumna()}{\string~StatusKolumna()}}
+{\footnotesize\ttfamily \label{class_status_kolumna_a86d0544d96e0c3ca4efcffde7a849a40} 
+Status\+Kolumna::\+\texorpdfstring{$\sim$}{\string~}\+Status\+Kolumna (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destruktor wszystkich Node\textquotesingle{}ow (wszystkich elementow listy). 
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_status_kolumna_doc-func-members}
+\doxysubsection{Dokumentacja funkcji składowych}
+\Hypertarget{class_status_kolumna_afd9cdcaa2fb119a969f5a99a379b5a3b}\index{StatusKolumna@{StatusKolumna}!dodajZlecenie@{dodajZlecenie}}
+\index{dodajZlecenie@{dodajZlecenie}!StatusKolumna@{StatusKolumna}}
+\doxysubsubsection{\texorpdfstring{dodajZlecenie()}{dodajZlecenie()}}
+{\footnotesize\ttfamily \label{class_status_kolumna_afd9cdcaa2fb119a969f5a99a379b5a3b} 
+void Status\+Kolumna::\+dodaj\+Zlecenie (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_zlecenie}{Zlecenie}} \texorpdfstring{$\ast$}{*}}]{nowe\+Zlecenie}{}\end{DoxyParamCaption})}
+
+
+
+tworzy nowy Node i dodaje go na koniec \textquotesingle{}kolumny\textquotesingle{} 
+
+
+\begin{DoxyParams}{Parametry}
+{\em nowe\+Zlecenie} & -\/ wskaznik na \doxylink{class_zlecenie}{Zlecenie} \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_status_kolumna_af83394728a6e4a1907bdf8a812de429c}\index{StatusKolumna@{StatusKolumna}!getNazwa@{getNazwa}}
+\index{getNazwa@{getNazwa}!StatusKolumna@{StatusKolumna}}
+\doxysubsubsection{\texorpdfstring{getNazwa()}{getNazwa()}}
+{\footnotesize\ttfamily \label{class_status_kolumna_af83394728a6e4a1907bdf8a812de429c} 
+std::\+string Status\+Kolumna::\+get\+Nazwa (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Pobiera nazwe kolumny statusu. 
+
+\begin{DoxyReturn}{Zwraca}
+std::\+string Nazwa kolumny 
+\end{DoxyReturn}
+\Hypertarget{class_status_kolumna_a399295c9343c40585dcfeb78ef4ceb83}\index{StatusKolumna@{StatusKolumna}!wyswietlKolumne@{wyswietlKolumne}}
+\index{wyswietlKolumne@{wyswietlKolumne}!StatusKolumna@{StatusKolumna}}
+\doxysubsubsection{\texorpdfstring{wyswietlKolumne()}{wyswietlKolumne()}}
+{\footnotesize\ttfamily \label{class_status_kolumna_a399295c9343c40585dcfeb78ef4ceb83} 
+void Status\+Kolumna::\+wyswietl\+Kolumne (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Wyswietla szczegoly kazdego zlecenia z calej listy. 
+
+
+
+Dokumentacja dla tej klasy została wygenerowana z plików:\+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_status_kolumna_8h}{Status\+Kolumna.\+h}}\item 
+\doxymbox{\hyperlink{_status_kolumna_8cpp}{Status\+Kolumna.\+cpp}}\end{DoxyCompactItemize}

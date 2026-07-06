@@ -1,0 +1,182 @@
+\begin{theindex}
+
+  \item {\texorpdfstring{$\sim$}{\string~}NodeZlecenie}
+    \subitem {NodeZlecenie}, \hyperpage{9}
+  \item {\texorpdfstring{$\sim$}{\string~}StatusKolumna}
+    \subitem {StatusKolumna}, \hyperpage{12}
+  \item {\texorpdfstring{$\sim$}{\string~}TablicaGlowna}
+    \subitem {TablicaGlowna}, \hyperpage{13}
+  \item {\texorpdfstring{$\sim$}{\string~}Zlecenie}
+    \subitem {Zlecenie}, \hyperpage{16}
+
+  \indexspace
+
+  \item {czyZrealizowana}
+    \subitem {Notka}, \hyperpage{11}
+
+  \indexspace
+
+  \item {deadline}
+    \subitem {Zlecenie}, \hyperpage{17}
+  \item {dodajNotke}
+    \subitem {Zlecenie}, \hyperpage{16}
+  \item {dodajNoweZlecenie}
+    \subitem {TablicaGlowna}, \hyperpage{14}
+  \item {dodajZlecenie}
+    \subitem {StatusKolumna}, \hyperpage{12}
+
+  \indexspace
+
+  \item {getLiczbaNotek}
+    \subitem {Zlecenie}, \hyperpage{16}
+  \item {getNastepny}
+    \subitem {NodeZlecenie}, \hyperpage{9}
+  \item {getNazwa}
+    \subitem {Klient}, \hyperpage{8}
+    \subitem {StatusKolumna}, \hyperpage{12}
+  \item {getNotka}
+    \subitem {Zlecenie}, \hyperpage{16}
+  \item {getZlecenie}
+    \subitem {NodeZlecenie}, \hyperpage{9}
+
+  \indexspace
+
+  \item {kategoria}
+    \subitem {Zlecenie}, \hyperpage{17}
+  \item {Klient}, \hyperpage{7}
+    \subitem {getNazwa}, \hyperpage{8}
+    \subitem {Klient}, \hyperpage{7}
+    \subitem {wyswietlWizytowke}, \hyperpage{8}
+  \item {Klient.cpp}, \hyperpage{27}
+  \item {Klient.h}, \hyperpage{27}
+
+  \indexspace
+
+  \item {liczbaNotek}
+    \subitem {Zlecenie}, \hyperpage{17}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{30}
+  \item {main.cpp}, \hyperpage{29}
+    \subitem {main}, \hyperpage{30}
+  \item {maxNotek}
+    \subitem {Zlecenie}, \hyperpage{17}
+
+  \indexspace
+
+  \item {NodeZlecenie}, \hyperpage{8}
+    \subitem {\texorpdfstring{$\sim$}{\string~}NodeZlecenie}, 
+		\hyperpage{9}
+    \subitem {getNastepny}, \hyperpage{9}
+    \subitem {getZlecenie}, \hyperpage{9}
+    \subitem {NodeZlecenie}, \hyperpage{9}
+    \subitem {setNastepny}, \hyperpage{9}
+  \item {NodeZlecenie.cpp}, \hyperpage{30}
+  \item {NodeZlecenie.h}, \hyperpage{30}
+  \item {Notka}, \hyperpage{10}
+    \subitem {czyZrealizowana}, \hyperpage{11}
+    \subitem {Notka}, \hyperpage{10}
+    \subitem {oznaczZrealizowana}, \hyperpage{11}
+    \subitem {wyswietlNotke}, \hyperpage{11}
+  \item {Notka.cpp}, \hyperpage{32}
+  \item {Notka.h}, \hyperpage{33}
+
+  \indexspace
+
+  \item {opis}
+    \subitem {Zlecenie}, \hyperpage{17}
+  \item {oznaczZrealizowana}
+    \subitem {Notka}, \hyperpage{11}
+
+  \indexspace
+
+  \item {priorytet}
+    \subitem {Zlecenie}, \hyperpage{17}
+
+  \indexspace
+
+  \item {setNastepny}
+    \subitem {NodeZlecenie}, \hyperpage{9}
+  \item {StatusKolumna}, \hyperpage{11}
+    \subitem {\texorpdfstring{$\sim$}{\string~}StatusKolumna}, 
+		\hyperpage{12}
+    \subitem {dodajZlecenie}, \hyperpage{12}
+    \subitem {getNazwa}, \hyperpage{12}
+    \subitem {StatusKolumna}, \hyperpage{12}
+    \subitem {wyswietlKolumne}, \hyperpage{12}
+  \item {StatusKolumna.cpp}, \hyperpage{34}
+  \item {StatusKolumna.h}, \hyperpage{35}
+  \item {stawka}
+    \subitem {Zlecenie}, \hyperpage{17}
+
+  \indexspace
+
+  \item {TablicaGlowna}, \hyperpage{13}
+    \subitem {\texorpdfstring{$\sim$}{\string~}TablicaGlowna}, 
+		\hyperpage{13}
+    \subitem {dodajNoweZlecenie}, \hyperpage{14}
+    \subitem {TablicaGlowna}, \hyperpage{13}
+    \subitem {wyswietlTablice}, \hyperpage{14}
+  \item {TablicaGlowna.cpp}, \hyperpage{37}
+  \item {TablicaGlowna.h}, \hyperpage{37}
+  \item {tablicaNotek}
+    \subitem {Zlecenie}, \hyperpage{17}
+  \item {tytul}
+    \subitem {Zlecenie}, \hyperpage{18}
+
+  \indexspace
+
+  \item {wyswietlKolumne}
+    \subitem {StatusKolumna}, \hyperpage{12}
+  \item {wyswietlNotke}
+    \subitem {Notka}, \hyperpage{11}
+  \item {wyswietlNotki}
+    \subitem {Zlecenie}, \hyperpage{16}
+  \item {wyswietlSzczegoly}
+    \subitem {Zlecenie}, \hyperpage{17}
+    \subitem {ZlecenieLong}, \hyperpage{20}
+    \subitem {ZleceniePodcast}, \hyperpage{23}
+    \subitem {ZlecenieShort}, \hyperpage{25}
+  \item {wyswietlTablice}
+    \subitem {TablicaGlowna}, \hyperpage{14}
+  \item {wyswietlWizytowke}
+    \subitem {Klient}, \hyperpage{8}
+
+  \indexspace
+
+  \item {Zlecenia.cpp}, \hyperpage{39}
+  \item {Zlecenia.h}, \hyperpage{40}
+  \item {Zlecenie}, \hyperpage{14}
+    \subitem {\texorpdfstring{$\sim$}{\string~}Zlecenie}, 
+		\hyperpage{16}
+    \subitem {deadline}, \hyperpage{17}
+    \subitem {dodajNotke}, \hyperpage{16}
+    \subitem {getLiczbaNotek}, \hyperpage{16}
+    \subitem {getNotka}, \hyperpage{16}
+    \subitem {kategoria}, \hyperpage{17}
+    \subitem {liczbaNotek}, \hyperpage{17}
+    \subitem {maxNotek}, \hyperpage{17}
+    \subitem {opis}, \hyperpage{17}
+    \subitem {priorytet}, \hyperpage{17}
+    \subitem {stawka}, \hyperpage{17}
+    \subitem {tablicaNotek}, \hyperpage{17}
+    \subitem {tytul}, \hyperpage{18}
+    \subitem {wyswietlNotki}, \hyperpage{16}
+    \subitem {wyswietlSzczegoly}, \hyperpage{17}
+    \subitem {Zlecenie}, \hyperpage{16}
+    \subitem {zleceniodawca}, \hyperpage{18}
+  \item {ZlecenieLong}, \hyperpage{18}
+    \subitem {wyswietlSzczegoly}, \hyperpage{20}
+    \subitem {ZlecenieLong}, \hyperpage{20}
+  \item {ZleceniePodcast}, \hyperpage{21}
+    \subitem {wyswietlSzczegoly}, \hyperpage{23}
+    \subitem {ZleceniePodcast}, \hyperpage{22}
+  \item {ZlecenieShort}, \hyperpage{23}
+    \subitem {wyswietlSzczegoly}, \hyperpage{25}
+    \subitem {ZlecenieShort}, \hyperpage{25}
+  \item {zleceniodawca}
+    \subitem {Zlecenie}, \hyperpage{18}
+
+\end{theindex}

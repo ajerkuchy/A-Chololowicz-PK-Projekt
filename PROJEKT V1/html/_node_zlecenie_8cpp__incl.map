@@ -1,0 +1,21 @@
+<map id="NodeZlecenie.cpp" name="NodeZlecenie.cpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="58,5,184,32"/>
+<area shape="rect" id="Node000002" href="$_node_zlecenie_8h.html" title="Deklaracja wezla listy przechowujacego poszczegolne zlecenia." alt="" coords="65,80,177,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="122,30,124,65,118,64,120,35"/>
+<area shape="rect" id="Node000003" href="$_zlecenia_8h.html" title=" " alt="" coords="80,155,162,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="122,105,124,140,118,138,120,110"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,304,77,331"/>
+<area shape="poly" id="edge11_Node000002_Node000005" title=" " alt="" coords="105,110,61,158,38,192,21,230,19,245,20,260,29,290,24,291,15,261,13,245,16,229,33,190,57,155,107,105"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="174,304,228,331"/>
+<area shape="poly" id="edge12_Node000002_Node000006" title=" " alt="" coords="137,104,190,154,216,189,236,229,238,245,236,263,221,293,218,289,230,261,233,245,230,230,212,192,186,158,137,110"/>
+<area shape="rect" id="Node000004" href="$_klient_8h.html" title="Deklaracja klasy Klient reprezentujaca zleceniodawce dla agencji." alt="" coords="134,229,199,256"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="130,179,153,216,148,216,128,184"/>
+<area shape="poly" id="edge9_Node000003_Node000005" title=" " alt="" coords="86,184,57,203,43,216,33,231,28,244,27,259,33,289,27,289,22,260,23,243,28,228,39,212,54,199,89,180"/>
+<area shape="poly" id="edge10_Node000003_Node000006" title=" " alt="" coords="155,179,188,199,203,212,214,228,219,243,220,260,214,291,210,288,215,259,214,244,209,231,199,216,185,203,154,184"/>
+<area shape="rect" id="Node000007" href="$_notka_8h.html" title="Deklaracja klasy Notka do obslugi uwag klientow." alt="" coords="42,229,109,256"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="115,180,94,217,89,215,112,184"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="147,257,77,298,75,294,142,256"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="174,254,191,291,186,289,171,259"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="72,255,56,291,51,289,68,258"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="98,254,169,295,164,297,97,259"/>
+</map>

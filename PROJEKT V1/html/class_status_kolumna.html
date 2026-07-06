@@ -1,0 +1,241 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>A Chololowicz gr.5 Projekt PK konsolowy taskboard: Dokumentacja klasy StatusKolumna</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">A Chololowicz gr.5 Projekt PK konsolowy taskboard
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Wygenerowano za pomocą Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Szukaj',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_status_kolumna.html','','class_status_kolumna-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Wczytywanie...</div>
+<div class="SRStatus" id="Searching">Szukanie...</div>
+<div class="SRStatus" id="NoMatches">Brak dopasowań</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Dokumentacja klasy StatusKolumna</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Klasa reprezentujaca pojedyncza kolumne na tablicy zadan w postaci dynamicznej listy jednokierunkowej Pozwala dodawac i przegladac zlecenia oraz automatycznie zarzadza pamiecia podpietych Node'ow.  
+ <a href="#details">Więcej...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_status_kolumna_8h_source.html">StatusKolumna.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Metody publiczne</h2></td></tr>
+<tr class="memitem:a391c8e6a4bc5612bb14aac4304d81b93" id="r_a391c8e6a4bc5612bb14aac4304d81b93"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a391c8e6a4bc5612bb14aac4304d81b93">StatusKolumna</a> (std::string nazwaKolumny)</td></tr>
+<tr class="memdesc:a391c8e6a4bc5612bb14aac4304d81b93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Konstruktor pustej kolumny statusu.  <br /></td></tr>
+<tr class="memitem:a86d0544d96e0c3ca4efcffde7a849a40" id="r_a86d0544d96e0c3ca4efcffde7a849a40"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a86d0544d96e0c3ca4efcffde7a849a40">~StatusKolumna</a> ()</td></tr>
+<tr class="memdesc:a86d0544d96e0c3ca4efcffde7a849a40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destruktor wszystkich Node'ow (wszystkich elementow listy).  <br /></td></tr>
+<tr class="memitem:afd9cdcaa2fb119a969f5a99a379b5a3b" id="r_afd9cdcaa2fb119a969f5a99a379b5a3b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afd9cdcaa2fb119a969f5a99a379b5a3b">dodajZlecenie</a> (<a class="el" href="class_zlecenie.html">Zlecenie</a> *noweZlecenie)</td></tr>
+<tr class="memdesc:afd9cdcaa2fb119a969f5a99a379b5a3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">tworzy nowy Node i dodaje go na koniec 'kolumny'  <br /></td></tr>
+<tr class="memitem:a399295c9343c40585dcfeb78ef4ceb83" id="r_a399295c9343c40585dcfeb78ef4ceb83"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a399295c9343c40585dcfeb78ef4ceb83">wyswietlKolumne</a> () const</td></tr>
+<tr class="memdesc:a399295c9343c40585dcfeb78ef4ceb83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wyswietla szczegoly kazdego zlecenia z calej listy.  <br /></td></tr>
+<tr class="memitem:af83394728a6e4a1907bdf8a812de429c" id="r_af83394728a6e4a1907bdf8a812de429c"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#af83394728a6e4a1907bdf8a812de429c">getNazwa</a> () const</td></tr>
+<tr class="memdesc:af83394728a6e4a1907bdf8a812de429c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pobiera nazwe kolumny statusu.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Opis szczegółowy</h2>
+<div class="textblock"><p>Klasa reprezentujaca pojedyncza kolumne na tablicy zadan w postaci dynamicznej listy jednokierunkowej Pozwala dodawac i przegladac zlecenia oraz automatycznie zarzadza pamiecia podpietych Node'ow. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Dokumentacja konstruktora i destruktora</h2>
+<a id="a391c8e6a4bc5612bb14aac4304d81b93" name="a391c8e6a4bc5612bb14aac4304d81b93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a391c8e6a4bc5612bb14aac4304d81b93">&#9670;&#160;</a></span>StatusKolumna()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">StatusKolumna::StatusKolumna </td>
+          <td>(</td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>nazwaKolumny</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Konstruktor pustej kolumny statusu. </p>
+
+</div>
+</div>
+<a id="a86d0544d96e0c3ca4efcffde7a849a40" name="a86d0544d96e0c3ca4efcffde7a849a40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86d0544d96e0c3ca4efcffde7a849a40">&#9670;&#160;</a></span>~StatusKolumna()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">StatusKolumna::~StatusKolumna </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destruktor wszystkich Node'ow (wszystkich elementow listy). </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Dokumentacja funkcji składowych</h2>
+<a id="afd9cdcaa2fb119a969f5a99a379b5a3b" name="afd9cdcaa2fb119a969f5a99a379b5a3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd9cdcaa2fb119a969f5a99a379b5a3b">&#9670;&#160;</a></span>dodajZlecenie()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StatusKolumna::dodajZlecenie </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_zlecenie.html">Zlecenie</a> *</td>          <td class="paramname"><span class="paramname"><em>noweZlecenie</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>tworzy nowy Node i dodaje go na koniec 'kolumny' </p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">noweZlecenie</td><td>- wskaznik na <a class="el" href="class_zlecenie.html" title="Abstrakcyjna klasa bazowa reprezentujaca pojedyncze zlecenie Skupia bazowo wspolne cechy formatow wid...">Zlecenie</a> </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af83394728a6e4a1907bdf8a812de429c" name="af83394728a6e4a1907bdf8a812de429c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af83394728a6e4a1907bdf8a812de429c">&#9670;&#160;</a></span>getNazwa()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string StatusKolumna::getNazwa </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pobiera nazwe kolumny statusu. </p>
+<dl class="section return"><dt>Zwraca</dt><dd>std::string Nazwa kolumny </dd></dl>
+
+</div>
+</div>
+<a id="a399295c9343c40585dcfeb78ef4ceb83" name="a399295c9343c40585dcfeb78ef4ceb83"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a399295c9343c40585dcfeb78ef4ceb83">&#9670;&#160;</a></span>wyswietlKolumne()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StatusKolumna::wyswietlKolumne </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Wyswietla szczegoly kazdego zlecenia z calej listy. </p>
+
+</div>
+</div>
+<hr/>Dokumentacja dla tej klasy została wygenerowana z plików:<ul>
+<li><a class="el" href="_status_kolumna_8h_source.html">StatusKolumna.h</a></li>
+<li><a class="el" href="_status_kolumna_8cpp.html">StatusKolumna.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_status_kolumna.html">StatusKolumna</a></li>
+    <li class="footer">Wygenerowano za pomocą <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

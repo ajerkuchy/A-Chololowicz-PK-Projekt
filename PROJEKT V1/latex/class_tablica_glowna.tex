@@ -1,0 +1,86 @@
+\doxysection{Dokumentacja klasy Tablica\+Glowna}
+\hypertarget{class_tablica_glowna}{}\label{class_tablica_glowna}\index{TablicaGlowna@{TablicaGlowna}}
+
+
+Klasa spinajaca wszystkie kolumny w jedna tablice zadan. (dynamiczna tablica wskaznikow na obiekty \doxylink{class_status_kolumna}{Status\+Kolumna}).  
+
+
+
+
+{\ttfamily \+\#include $<$Tablica\+Glowna.\+h$>$}
+
+\doxysubsubsection*{Metody publiczne}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_tablica_glowna_af8c30ad76a90578f728ff6594084b39f}{Tablica\+Glowna}} ()
+\begin{DoxyCompactList}\small\item\em Konstruktor domyslnej tablicy (4 statusy postepu). \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_tablica_glowna_ae592ce310c9e4e2d00c5f673a036e725}{\texorpdfstring{$\sim$}{\string~}\+Tablica\+Glowna}} ()
+\begin{DoxyCompactList}\small\item\em Destruktor usuwajacy wszystkie kolumny (i w efekcie ich zawartosc -\/ wszystkie podpiete zlecenia). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_tablica_glowna_a96de2bd4445508ca6e3ea20a927d5188}{dodaj\+Nowe\+Zlecenie}} (\doxymbox{\hyperlink{class_zlecenie}{Zlecenie}} \texorpdfstring{$\ast$}{*}nowe\+Zlecenie)
+\begin{DoxyCompactList}\small\item\em Dodaje nowe zlecenie do pierwszej kolumny (\textquotesingle{}do zrobienia\textquotesingle{}). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_tablica_glowna_aef469723c25cce5858e15629257408ee}{wyswietl\+Tablice}} () const
+\begin{DoxyCompactList}\small\item\em wyswietla kolejno zawartosc wszystkich tablic \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Opis szczegółowy}
+Klasa spinajaca wszystkie kolumny w jedna tablice zadan. (dynamiczna tablica wskaznikow na obiekty \doxylink{class_status_kolumna}{Status\+Kolumna}). 
+
+\label{doc-constructors}
+\Hypertarget{class_tablica_glowna_doc-constructors}
+\doxysubsection{Dokumentacja konstruktora i destruktora}
+\Hypertarget{class_tablica_glowna_af8c30ad76a90578f728ff6594084b39f}\index{TablicaGlowna@{TablicaGlowna}!TablicaGlowna@{TablicaGlowna}}
+\index{TablicaGlowna@{TablicaGlowna}!TablicaGlowna@{TablicaGlowna}}
+\doxysubsubsection{\texorpdfstring{TablicaGlowna()}{TablicaGlowna()}}
+{\footnotesize\ttfamily \label{class_tablica_glowna_af8c30ad76a90578f728ff6594084b39f} 
+Tablica\+Glowna::\+\+Tablica\+Glowna (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Konstruktor domyslnej tablicy (4 statusy postepu). 
+
+\Hypertarget{class_tablica_glowna_ae592ce310c9e4e2d00c5f673a036e725}\index{TablicaGlowna@{TablicaGlowna}!````~TablicaGlowna@{\texorpdfstring{$\sim$}{\string~}TablicaGlowna}}
+\index{````~TablicaGlowna@{\texorpdfstring{$\sim$}{\string~}TablicaGlowna}!TablicaGlowna@{TablicaGlowna}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}TablicaGlowna()}{\string~TablicaGlowna()}}
+{\footnotesize\ttfamily \label{class_tablica_glowna_ae592ce310c9e4e2d00c5f673a036e725} 
+Tablica\+Glowna::\+\texorpdfstring{$\sim$}{\string~}\+Tablica\+Glowna (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Destruktor usuwajacy wszystkie kolumny (i w efekcie ich zawartosc -\/ wszystkie podpiete zlecenia). 
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_tablica_glowna_doc-func-members}
+\doxysubsection{Dokumentacja funkcji składowych}
+\Hypertarget{class_tablica_glowna_a96de2bd4445508ca6e3ea20a927d5188}\index{TablicaGlowna@{TablicaGlowna}!dodajNoweZlecenie@{dodajNoweZlecenie}}
+\index{dodajNoweZlecenie@{dodajNoweZlecenie}!TablicaGlowna@{TablicaGlowna}}
+\doxysubsubsection{\texorpdfstring{dodajNoweZlecenie()}{dodajNoweZlecenie()}}
+{\footnotesize\ttfamily \label{class_tablica_glowna_a96de2bd4445508ca6e3ea20a927d5188} 
+void Tablica\+Glowna::\+dodaj\+Nowe\+Zlecenie (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_zlecenie}{Zlecenie}} \texorpdfstring{$\ast$}{*}}]{nowe\+Zlecenie}{}\end{DoxyParamCaption})}
+
+
+
+Dodaje nowe zlecenie do pierwszej kolumny (\textquotesingle{}do zrobienia\textquotesingle{}). 
+
+
+\begin{DoxyParams}{Parametry}
+{\em nowe\+Zlecenie} & -\/ Wksaznik na nowo utworzony obiekt \doxylink{class_zlecenie}{Zlecenie} \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_tablica_glowna_aef469723c25cce5858e15629257408ee}\index{TablicaGlowna@{TablicaGlowna}!wyswietlTablice@{wyswietlTablice}}
+\index{wyswietlTablice@{wyswietlTablice}!TablicaGlowna@{TablicaGlowna}}
+\doxysubsubsection{\texorpdfstring{wyswietlTablice()}{wyswietlTablice()}}
+{\footnotesize\ttfamily \label{class_tablica_glowna_aef469723c25cce5858e15629257408ee} 
+void Tablica\+Glowna::\+wyswietl\+Tablice (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+wyswietla kolejno zawartosc wszystkich tablic 
+
+
+
+Dokumentacja dla tej klasy została wygenerowana z plików:\+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_tablica_glowna_8h}{Tablica\+Glowna.\+h}}\item 
+\doxymbox{\hyperlink{_tablica_glowna_8cpp}{Tablica\+Glowna.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,120 @@
+\doxysection{Dokumentacja klasy Zlecenie\+Long}
+\hypertarget{class_zlecenie_long}{}\label{class_zlecenie_long}\index{ZlecenieLong@{ZlecenieLong}}
+
+
+Klasa potomna reprezentujaca dlugie (poziome) formaty.  
+
+
+
+
+{\ttfamily \+\#include $<$Zlecenia.\+h$>$}
+
+
+
+Diagram dziedziczenia dla Zlecenie\+Long
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=154pt]{class_zlecenie_long__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Diagram współpracy dla Zlecenie\+Long:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=243pt]{class_zlecenie_long__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Metody publiczne}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_zlecenie_long_ac2cace7e8750ba968bdb3d5606195c2a}{Zlecenie\+Long}} (std::\+string \doxymbox{\hyperlink{class_zlecenie_abf226931cf6fcb8b18225d50126d9369}{tytul}}, std::\+string \doxymbox{\hyperlink{class_zlecenie_a4dbec3e01acab0401a30a5598b48aac4}{opis}}, std::\+string \doxymbox{\hyperlink{class_zlecenie_a4e819b44c43a27a60e93ece5e0911462}{deadline}}, std::\+string \doxymbox{\hyperlink{class_zlecenie_a3279e41753cbbc153891af2b69aaf263}{kategoria}}, double \doxymbox{\hyperlink{class_zlecenie_a729d39608c240ea23a29304da13c0d93}{stawka}}, int \doxymbox{\hyperlink{class_zlecenie_aae02ec6271ac015aded5b78ee01a7682}{priorytet}}, \doxymbox{\hyperlink{class_klient}{Klient}} \texorpdfstring{$\ast$}{*}klient, bool czy\+Animacje)
+\begin{DoxyCompactList}\small\item\em konstruktor obiektu dlugiego formatu wideo \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_zlecenie_long_ad603842fa3bff61d3034caaa31d0df6e}{wyswietl\+Szczegoly}} () const override
+\begin{DoxyCompactList}\small\item\em wyswietlanie szczegolow zlecenia Long form (polimorficzne -\/ wraz z informacja o animacjach) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Metody publiczne dziedziczone z \doxymbox{\hyperlink{class_zlecenie}{Zlecenie}}}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_zlecenie_a327c26b461dcb552ce391591a1621e04}{Zlecenie}} (std::\+string \doxymbox{\hyperlink{class_zlecenie_abf226931cf6fcb8b18225d50126d9369}{tytul}}, std::\+string \doxymbox{\hyperlink{class_zlecenie_a4dbec3e01acab0401a30a5598b48aac4}{opis}}, std::\+string \doxymbox{\hyperlink{class_zlecenie_a4e819b44c43a27a60e93ece5e0911462}{deadline}}, std::\+string \doxymbox{\hyperlink{class_zlecenie_a3279e41753cbbc153891af2b69aaf263}{kategoria}}, double \doxymbox{\hyperlink{class_zlecenie_a729d39608c240ea23a29304da13c0d93}{stawka}}, int \doxymbox{\hyperlink{class_zlecenie_aae02ec6271ac015aded5b78ee01a7682}{priorytet}}, \doxymbox{\hyperlink{class_klient}{Klient}} \texorpdfstring{$\ast$}{*}klient)
+\begin{DoxyCompactList}\small\item\em konstruktor dla podstawowych cech kazdego zlecenia \end{DoxyCompactList}\item 
+virtual \doxymbox{\hyperlink{class_zlecenie_adb7b1b778d5a1e7db85c74ce97cedc46}{\texorpdfstring{$\sim$}{\string~}\+Zlecenie}} ()
+\begin{DoxyCompactList}\small\item\em wirtualny destruktor klasy bazowej \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_zlecenie_aa81d9dbd2f8c46fe7d096a18a82788fa}{dodaj\+Notke}} (\doxymbox{\hyperlink{class_notka}{Notka}} \texorpdfstring{$\ast$}{*}nowa\+Notka)
+\begin{DoxyCompactList}\small\item\em Dodaje nowa uwage (notke) do zlecenia. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_zlecenie_a1f67e4eef428766e58525e3cd616ddf3}{wyswietl\+Notki}} () const
+\begin{DoxyCompactList}\small\item\em Wyswietla wszystkie notki dla zlecenia. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_notka}{Notka}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_zlecenie_aeff265a04fded6db92e2f4a1033aa75c}{get\+Notka}} (int indeks) const
+\begin{DoxyCompactList}\small\item\em Wyswietla wszystkie notki dla zlecenia. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_zlecenie_a1498f1dabd6f785fe500845a135373f0}{get\+Liczba\+Notek}} () const
+\begin{DoxyCompactList}\small\item\em zwraca ilosc notek aktualnie przypisanych do zlecenia \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Dodatkowe dziedziczone składowe}
+\doxysubsection*{Atrybuty chronione dziedziczone z \doxymbox{\hyperlink{class_zlecenie}{Zlecenie}}}
+\begin{DoxyCompactItemize}
+\item 
+std::\+string \doxymbox{\hyperlink{class_zlecenie_abf226931cf6fcb8b18225d50126d9369}{tytul}}
+\item 
+std::\+string \doxymbox{\hyperlink{class_zlecenie_a4dbec3e01acab0401a30a5598b48aac4}{opis}}
+\item 
+std::\+string \doxymbox{\hyperlink{class_zlecenie_a4e819b44c43a27a60e93ece5e0911462}{deadline}}
+\item 
+std::\+string \doxymbox{\hyperlink{class_zlecenie_a3279e41753cbbc153891af2b69aaf263}{kategoria}}
+\item 
+double \doxymbox{\hyperlink{class_zlecenie_a729d39608c240ea23a29304da13c0d93}{stawka}}
+\item 
+int \doxymbox{\hyperlink{class_zlecenie_aae02ec6271ac015aded5b78ee01a7682}{priorytet}}
+\item 
+\doxymbox{\hyperlink{class_klient}{Klient}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_zlecenie_a0a656c6212c80176c2f17fc666a7615b}{zleceniodawca}}
+\item 
+\doxymbox{\hyperlink{class_notka}{Notka}} \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{class_zlecenie_acfe8ecb6b18644193148bcef3439f5c1}{tablica\+Notek}}
+\item 
+int \doxymbox{\hyperlink{class_zlecenie_a1206f9368b40fede6b47b6e5cc104074}{liczba\+Notek}}
+\item 
+int \doxymbox{\hyperlink{class_zlecenie_a4fad404cc3f6180ce0bc9ac2457b7b75}{max\+Notek}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Opis szczegółowy}
+Klasa potomna reprezentujaca dlugie (poziome) formaty. 
+
+\label{doc-constructors}
+\Hypertarget{class_zlecenie_long_doc-constructors}
+\doxysubsection{Dokumentacja konstruktora i destruktora}
+\Hypertarget{class_zlecenie_long_ac2cace7e8750ba968bdb3d5606195c2a}\index{ZlecenieLong@{ZlecenieLong}!ZlecenieLong@{ZlecenieLong}}
+\index{ZlecenieLong@{ZlecenieLong}!ZlecenieLong@{ZlecenieLong}}
+\doxysubsubsection{\texorpdfstring{ZlecenieLong()}{ZlecenieLong()}}
+{\footnotesize\ttfamily \label{class_zlecenie_long_ac2cace7e8750ba968bdb3d5606195c2a} 
+Zlecenie\+Long::\+\+Zlecenie\+Long (\begin{DoxyParamCaption}\item[{std::\+string}]{tytul}{, }\item[{std::\+string}]{opis}{, }\item[{std::\+string}]{deadline}{, }\item[{std::\+string}]{kategoria}{, }\item[{double}]{stawka}{, }\item[{int}]{priorytet}{, }\item[{\doxymbox{\hyperlink{class_klient}{Klient}} \texorpdfstring{$\ast$}{*}}]{klient}{, }\item[{bool}]{czy\+Animacje}{}\end{DoxyParamCaption})}
+
+
+
+konstruktor obiektu dlugiego formatu wideo 
+
+
+
+\label{doc-func-members}
+\Hypertarget{class_zlecenie_long_doc-func-members}
+\doxysubsection{Dokumentacja funkcji składowych}
+\Hypertarget{class_zlecenie_long_ad603842fa3bff61d3034caaa31d0df6e}\index{ZlecenieLong@{ZlecenieLong}!wyswietlSzczegoly@{wyswietlSzczegoly}}
+\index{wyswietlSzczegoly@{wyswietlSzczegoly}!ZlecenieLong@{ZlecenieLong}}
+\doxysubsubsection{\texorpdfstring{wyswietlSzczegoly()}{wyswietlSzczegoly()}}
+{\footnotesize\ttfamily \label{class_zlecenie_long_ad603842fa3bff61d3034caaa31d0df6e} 
+void Zlecenie\+Long::\+wyswietl\+Szczegoly (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+wyswietlanie szczegolow zlecenia Long form (polimorficzne -\/ wraz z informacja o animacjach) 
+
+
+
+Implementuje \doxymbox{\hyperlink{class_zlecenie_a1c72603196da5061fc229b7884f5748e}{Zlecenie}}.
+
+
+
+Dokumentacja dla tej klasy została wygenerowana z plików:\+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{_zlecenia_8h}{Zlecenia.\+h}}\item 
+\doxymbox{\hyperlink{_zlecenia_8cpp}{Zlecenia.\+cpp}}\end{DoxyCompactItemize}

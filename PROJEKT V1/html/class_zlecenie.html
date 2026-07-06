@@ -1,0 +1,590 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pl">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>A Chololowicz gr.5 Projekt PK konsolowy taskboard: Dokumentacja klasy Zlecenie</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">A Chololowicz gr.5 Projekt PK konsolowy taskboard
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Wygenerowano za pomocą Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Szukaj',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('class_zlecenie.html','','class_zlecenie-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Wczytywanie...</div>
+<div class="SRStatus" id="Searching">Szukanie...</div>
+<div class="SRStatus" id="NoMatches">Brak dopasowań</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Dokumentacja klasy Zlecenie<span class="mlabels"><span class="mlabel abstract">abstract</span></span></div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Abstrakcyjna klasa bazowa reprezentujaca pojedyncze zlecenie Skupia bazowo wspolne cechy formatow wideo, a dla szczegolow zadania wymaga wykorzystania metody polimorficznej.  
+ <a href="#details">Więcej...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_zlecenia_8h_source.html">Zlecenia.h</a>&gt;</code></p>
+<div class="dynheader">
+Diagram dziedziczenia dla Zlecenie</div>
+<div class="dyncontent">
+<div class="center"><img src="class_zlecenie__inherit__graph.png" border="0" usemap="#a_zlecenie_inherit__map" loading="lazy" alt="Inheritance graph"/></div>
+<map name="a_zlecenie_inherit__map" id="a_zlecenie_inherit__map">
+<area shape="rect" title="Abstrakcyjna klasa bazowa reprezentujaca pojedyncze zlecenie Skupia bazowo wspolne cechy formatow wid..." alt="" coords="151,5,222,32"/>
+<area shape="rect" href="class_zlecenie_long.html" title="Klasa potomna reprezentujaca dlugie (poziome) formaty." alt="" coords="5,80,104,107"/>
+<area shape="poly" title=" " alt="" coords="153,41,79,82,76,77,148,38"/>
+<area shape="rect" href="class_zlecenie_podcast.html" title="Klasa potomna reprezentujaca formaty typu podcast." alt="" coords="127,80,246,107"/>
+<area shape="poly" title=" " alt="" coords="188,46,189,81,184,78,185,50"/>
+<area shape="rect" href="class_zlecenie_short.html" title="Klasa potomna reprezentujaca krotkie formaty pionowe." alt="" coords="269,80,370,107"/>
+<area shape="poly" title=" " alt="" coords="223,37,299,79,294,80,222,42"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
+<div class="dynheader">
+Diagram współpracy dla Zlecenie:</div>
+<div class="dyncontent">
+<div class="center"><img src="class_zlecenie__coll__graph.png" border="0" usemap="#a_zlecenie_coll__map" loading="lazy" alt="Collaboration graph"/></div>
+<map name="a_zlecenie_coll__map" id="a_zlecenie_coll__map">
+<area shape="rect" title="Abstrakcyjna klasa bazowa reprezentujaca pojedyncze zlecenie Skupia bazowo wspolne cechy formatow wid..." alt="" coords="60,104,130,131"/>
+<area shape="rect" href="class_klient.html" title="Klasa reprezentujace klienta agencji." alt="" coords="5,5,60,32"/>
+<area shape="poly" title=" " alt="" coords="29,45,32,64,37,79,48,92,64,103,59,104,45,96,32,81,26,65,27,50"/>
+<area shape="rect" href="class_notka.html" title="Klasa reprezentujaca pojedynczy komentarz klienta do danego materialu wideo." alt="" coords="130,5,186,32"/>
+<area shape="poly" title=" " alt="" coords="149,45,131,82,110,106,107,101,126,78,145,48"/>
+</map>
+<center><span class="legend">[<a target="top" href="graph_legend.html">legenda</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Metody publiczne</h2></td></tr>
+<tr class="memitem:a327c26b461dcb552ce391591a1621e04" id="r_a327c26b461dcb552ce391591a1621e04"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a327c26b461dcb552ce391591a1621e04">Zlecenie</a> (std::string <a class="el" href="#abf226931cf6fcb8b18225d50126d9369">tytul</a>, std::string <a class="el" href="#a4dbec3e01acab0401a30a5598b48aac4">opis</a>, std::string <a class="el" href="#a4e819b44c43a27a60e93ece5e0911462">deadline</a>, std::string <a class="el" href="#a3279e41753cbbc153891af2b69aaf263">kategoria</a>, double <a class="el" href="#a729d39608c240ea23a29304da13c0d93">stawka</a>, int <a class="el" href="#aae02ec6271ac015aded5b78ee01a7682">priorytet</a>, <a class="el" href="class_klient.html">Klient</a> *klient)</td></tr>
+<tr class="memdesc:a327c26b461dcb552ce391591a1621e04"><td class="mdescLeft">&#160;</td><td class="mdescRight">konstruktor dla podstawowych cech kazdego zlecenia  <br /></td></tr>
+<tr class="memitem:adb7b1b778d5a1e7db85c74ce97cedc46" id="r_adb7b1b778d5a1e7db85c74ce97cedc46"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#adb7b1b778d5a1e7db85c74ce97cedc46">~Zlecenie</a> ()</td></tr>
+<tr class="memdesc:adb7b1b778d5a1e7db85c74ce97cedc46"><td class="mdescLeft">&#160;</td><td class="mdescRight">wirtualny destruktor klasy bazowej  <br /></td></tr>
+<tr class="memitem:a1c72603196da5061fc229b7884f5748e" id="r_a1c72603196da5061fc229b7884f5748e"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a1c72603196da5061fc229b7884f5748e">wyswietlSzczegoly</a> () const =0</td></tr>
+<tr class="memdesc:a1c72603196da5061fc229b7884f5748e"><td class="mdescLeft">&#160;</td><td class="mdescRight">wirtualna metoda do wypisywania szczegolow zlecenia w konsoli  <br /></td></tr>
+<tr class="memitem:aa81d9dbd2f8c46fe7d096a18a82788fa" id="r_aa81d9dbd2f8c46fe7d096a18a82788fa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa81d9dbd2f8c46fe7d096a18a82788fa">dodajNotke</a> (<a class="el" href="class_notka.html">Notka</a> *nowaNotka)</td></tr>
+<tr class="memdesc:aa81d9dbd2f8c46fe7d096a18a82788fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dodaje nowa uwage (notke) do zlecenia.  <br /></td></tr>
+<tr class="memitem:a1f67e4eef428766e58525e3cd616ddf3" id="r_a1f67e4eef428766e58525e3cd616ddf3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1f67e4eef428766e58525e3cd616ddf3">wyswietlNotki</a> () const</td></tr>
+<tr class="memdesc:a1f67e4eef428766e58525e3cd616ddf3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wyswietla wszystkie notki dla zlecenia.  <br /></td></tr>
+<tr class="memitem:aeff265a04fded6db92e2f4a1033aa75c" id="r_aeff265a04fded6db92e2f4a1033aa75c"><td class="memItemLeft"><a class="el" href="class_notka.html">Notka</a> *&#160;</td><td class="memItemRight"><a class="el" href="#aeff265a04fded6db92e2f4a1033aa75c">getNotka</a> (int indeks) const</td></tr>
+<tr class="memdesc:aeff265a04fded6db92e2f4a1033aa75c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Wyswietla wszystkie notki dla zlecenia.  <br /></td></tr>
+<tr class="memitem:a1498f1dabd6f785fe500845a135373f0" id="r_a1498f1dabd6f785fe500845a135373f0"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a1498f1dabd6f785fe500845a135373f0">getLiczbaNotek</a> () const</td></tr>
+<tr class="memdesc:a1498f1dabd6f785fe500845a135373f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">zwraca ilosc notek aktualnie przypisanych do zlecenia  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Atrybuty chronione</h2></td></tr>
+<tr class="memitem:abf226931cf6fcb8b18225d50126d9369" id="r_abf226931cf6fcb8b18225d50126d9369"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#abf226931cf6fcb8b18225d50126d9369">tytul</a></td></tr>
+<tr class="memitem:a4dbec3e01acab0401a30a5598b48aac4" id="r_a4dbec3e01acab0401a30a5598b48aac4"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a4dbec3e01acab0401a30a5598b48aac4">opis</a></td></tr>
+<tr class="memitem:a4e819b44c43a27a60e93ece5e0911462" id="r_a4e819b44c43a27a60e93ece5e0911462"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a4e819b44c43a27a60e93ece5e0911462">deadline</a></td></tr>
+<tr class="memitem:a3279e41753cbbc153891af2b69aaf263" id="r_a3279e41753cbbc153891af2b69aaf263"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a3279e41753cbbc153891af2b69aaf263">kategoria</a></td></tr>
+<tr class="memitem:a729d39608c240ea23a29304da13c0d93" id="r_a729d39608c240ea23a29304da13c0d93"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a729d39608c240ea23a29304da13c0d93">stawka</a></td></tr>
+<tr class="memitem:aae02ec6271ac015aded5b78ee01a7682" id="r_aae02ec6271ac015aded5b78ee01a7682"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aae02ec6271ac015aded5b78ee01a7682">priorytet</a></td></tr>
+<tr class="memitem:a0a656c6212c80176c2f17fc666a7615b" id="r_a0a656c6212c80176c2f17fc666a7615b"><td class="memItemLeft"><a class="el" href="class_klient.html">Klient</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a0a656c6212c80176c2f17fc666a7615b">zleceniodawca</a></td></tr>
+<tr class="memitem:acfe8ecb6b18644193148bcef3439f5c1" id="r_acfe8ecb6b18644193148bcef3439f5c1"><td class="memItemLeft"><a class="el" href="class_notka.html">Notka</a> **&#160;</td><td class="memItemRight"><a class="el" href="#acfe8ecb6b18644193148bcef3439f5c1">tablicaNotek</a></td></tr>
+<tr class="memitem:a1206f9368b40fede6b47b6e5cc104074" id="r_a1206f9368b40fede6b47b6e5cc104074"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a1206f9368b40fede6b47b6e5cc104074">liczbaNotek</a></td></tr>
+<tr class="memitem:a4fad404cc3f6180ce0bc9ac2457b7b75" id="r_a4fad404cc3f6180ce0bc9ac2457b7b75"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a4fad404cc3f6180ce0bc9ac2457b7b75">maxNotek</a></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Opis szczegółowy</h2>
+<div class="textblock"><p>Abstrakcyjna klasa bazowa reprezentujaca pojedyncze zlecenie Skupia bazowo wspolne cechy formatow wideo, a dla szczegolow zadania wymaga wykorzystania metody polimorficznej. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Dokumentacja konstruktora i destruktora</h2>
+<a id="a327c26b461dcb552ce391591a1621e04" name="a327c26b461dcb552ce391591a1621e04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a327c26b461dcb552ce391591a1621e04">&#9670;&#160;</a></span>Zlecenie()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Zlecenie::Zlecenie </td>
+          <td>(</td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>tytul</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>opis</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>deadline</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>kategoria</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>stawka</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>priorytet</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_klient.html">Klient</a> *</td>          <td class="paramname"><span class="paramname"><em>klient</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>konstruktor dla podstawowych cech kazdego zlecenia </p>
+
+</div>
+</div>
+<a id="adb7b1b778d5a1e7db85c74ce97cedc46" name="adb7b1b778d5a1e7db85c74ce97cedc46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb7b1b778d5a1e7db85c74ce97cedc46">&#9670;&#160;</a></span>~Zlecenie()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual Zlecenie::~Zlecenie </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>wirtualny destruktor klasy bazowej </p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Dokumentacja funkcji składowych</h2>
+<a id="aa81d9dbd2f8c46fe7d096a18a82788fa" name="aa81d9dbd2f8c46fe7d096a18a82788fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa81d9dbd2f8c46fe7d096a18a82788fa">&#9670;&#160;</a></span>dodajNotke()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Zlecenie::dodajNotke </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_notka.html">Notka</a> *</td>          <td class="paramname"><span class="paramname"><em>nowaNotka</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Dodaje nowa uwage (notke) do zlecenia. </p>
+<dl class="params"><dt>Parametry</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nowaNotka</td><td>- Wskaznik na utworzony obiekt klasy <a class="el" href="class_notka.html" title="Klasa reprezentujaca pojedynczy komentarz klienta do danego materialu wideo.">Notka</a> </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1498f1dabd6f785fe500845a135373f0" name="a1498f1dabd6f785fe500845a135373f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1498f1dabd6f785fe500845a135373f0">&#9670;&#160;</a></span>getLiczbaNotek()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Zlecenie::getLiczbaNotek </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>zwraca ilosc notek aktualnie przypisanych do zlecenia </p>
+<dl class="section return"><dt>Zwraca</dt><dd>int Liczba notatek </dd></dl>
+
+</div>
+</div>
+<a id="aeff265a04fded6db92e2f4a1033aa75c" name="aeff265a04fded6db92e2f4a1033aa75c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeff265a04fded6db92e2f4a1033aa75c">&#9670;&#160;</a></span>getNotka()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_notka.html">Notka</a> * Zlecenie::getNotka </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>indeks</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Wyswietla wszystkie notki dla zlecenia. </p>
+
+</div>
+</div>
+<a id="a1f67e4eef428766e58525e3cd616ddf3" name="a1f67e4eef428766e58525e3cd616ddf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f67e4eef428766e58525e3cd616ddf3">&#9670;&#160;</a></span>wyswietlNotki()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Zlecenie::wyswietlNotki </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Wyswietla wszystkie notki dla zlecenia. </p>
+
+</div>
+</div>
+<a id="a1c72603196da5061fc229b7884f5748e" name="a1c72603196da5061fc229b7884f5748e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c72603196da5061fc229b7884f5748e">&#9670;&#160;</a></span>wyswietlSzczegoly()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Zlecenie::wyswietlSzczegoly </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>wirtualna metoda do wypisywania szczegolow zlecenia w konsoli </p>
+
+<p>Implementowany w <a class="el" href="class_zlecenie_long.html#ad603842fa3bff61d3034caaa31d0df6e">ZlecenieLong</a>, <a class="el" href="class_zlecenie_podcast.html#abe6891dd9e00916937f825bd52c163bf">ZleceniePodcast</a> i <a class="el" href="class_zlecenie_short.html#a4c5904e143a4d66cbaca22d1607b28dc">ZlecenieShort</a>.</p>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Dokumentacja atrybutów składowych</h2>
+<a id="a4e819b44c43a27a60e93ece5e0911462" name="a4e819b44c43a27a60e93ece5e0911462"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e819b44c43a27a60e93ece5e0911462">&#9670;&#160;</a></span>deadline</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Zlecenie::deadline</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3279e41753cbbc153891af2b69aaf263" name="a3279e41753cbbc153891af2b69aaf263"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3279e41753cbbc153891af2b69aaf263">&#9670;&#160;</a></span>kategoria</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Zlecenie::kategoria</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1206f9368b40fede6b47b6e5cc104074" name="a1206f9368b40fede6b47b6e5cc104074"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1206f9368b40fede6b47b6e5cc104074">&#9670;&#160;</a></span>liczbaNotek</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Zlecenie::liczbaNotek</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4fad404cc3f6180ce0bc9ac2457b7b75" name="a4fad404cc3f6180ce0bc9ac2457b7b75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4fad404cc3f6180ce0bc9ac2457b7b75">&#9670;&#160;</a></span>maxNotek</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Zlecenie::maxNotek</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4dbec3e01acab0401a30a5598b48aac4" name="a4dbec3e01acab0401a30a5598b48aac4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4dbec3e01acab0401a30a5598b48aac4">&#9670;&#160;</a></span>opis</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Zlecenie::opis</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aae02ec6271ac015aded5b78ee01a7682" name="aae02ec6271ac015aded5b78ee01a7682"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae02ec6271ac015aded5b78ee01a7682">&#9670;&#160;</a></span>priorytet</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Zlecenie::priorytet</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a729d39608c240ea23a29304da13c0d93" name="a729d39608c240ea23a29304da13c0d93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a729d39608c240ea23a29304da13c0d93">&#9670;&#160;</a></span>stawka</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Zlecenie::stawka</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acfe8ecb6b18644193148bcef3439f5c1" name="acfe8ecb6b18644193148bcef3439f5c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfe8ecb6b18644193148bcef3439f5c1">&#9670;&#160;</a></span>tablicaNotek</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_notka.html">Notka</a>** Zlecenie::tablicaNotek</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abf226931cf6fcb8b18225d50126d9369" name="abf226931cf6fcb8b18225d50126d9369"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf226931cf6fcb8b18225d50126d9369">&#9670;&#160;</a></span>tytul</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Zlecenie::tytul</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0a656c6212c80176c2f17fc666a7615b" name="a0a656c6212c80176c2f17fc666a7615b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a656c6212c80176c2f17fc666a7615b">&#9670;&#160;</a></span>zleceniodawca</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_klient.html">Klient</a>* Zlecenie::zleceniodawca</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Dokumentacja dla tej klasy została wygenerowana z plików:<ul>
+<li><a class="el" href="_zlecenia_8h_source.html">Zlecenia.h</a></li>
+<li><a class="el" href="_zlecenia_8cpp.html">Zlecenia.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_zlecenie.html">Zlecenie</a></li>
+    <li class="footer">Wygenerowano za pomocą <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>
